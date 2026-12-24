@@ -19,6 +19,7 @@ int main()
         q = q / 10;
     }
 
+    
     if (result == n)
         printf("strong number");
     else

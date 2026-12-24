@@ -5,8 +5,7 @@ int main()
     char str[100], str2[100], i, j;
     printf("enter the string:");
     fgets(str, sizeof(str), stdin);
-    for (i = strlen(str) - 1, j = 0; i >= 0; i--, j++)
-        ;
+    for (i = strlen(str) - 1, j = 0; i >= 0; i--, j++)  
     {
         str2[j] = str[i];
     }
